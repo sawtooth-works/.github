@@ -25,15 +25,6 @@ We build back-ends and libraries in the open, and every frontend we ship follows
 | **03** | **Built without frills** | Every feature has to earn its place. |
 | **04** | **AI for docs, not code** | Documentation may be AI-assisted. Source code is not. |
 
-## Use of AI
-
-> [!IMPORTANT]
-> **We use AI only for documentation. Source code is not written with AI.**
-
-| What | AI assistance |
-|:--|:--|
-| READMEs, guides and other docs | **Yes**, may be written with AI assistance |
-| Source code | **No** |
 
 ## Community
 
