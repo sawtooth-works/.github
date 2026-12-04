@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://discord.gg/W6sKEvXvtv"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Sawtooth Works community on Discord"></a>
-  <a href="#use-of-ai"><img src="https://img.shields.io/badge/AI-Docs%20only-111111?style=for-the-badge" alt="AI is used only for documentation, never for source code"></a>
 </p>
 
 > [!WARNING]
