@@ -20,8 +20,7 @@ We build back-ends and libraries in the open, and every frontend we ship follows
 | # | Principle | In practice |
 |:--|:--|:--|
 | **01** | **Open by default** | Code lives in public, free to use, study and improve. |
-| **02** | **Brutalist frontend** | Structure you can see. No gradients, no glass, no ornament. |
-| **03** | **Built without frills** | Every feature has to earn its place. |
+| **02** | **Built without frills** | Every feature has to earn its place. |
 
 ## Community
 
